@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Replace https://ant-windows.example.com with your actual domain -->
   <url>
-    <loc>https://ant-windows.example.com/</loc>
+    <loc>https://ant-earth.vercel.app/</loc>
     <lastmod>2023-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
